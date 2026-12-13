@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import "./Nav.css";
 import { Link } from "react-router-dom";
 import { Items } from "../Items";
+import Login from "../Login";
 
 const Nav = () => {
 
@@ -24,7 +25,9 @@ const Nav = () => {
             </li>
           );
         })}
+        <Link to={"/login"}>
         <button>Sign Up</button>
+        </Link>
       </ul>
     </nav>
   );

@@ -9,7 +9,7 @@ const Hero = (props) => {
         <div className="hero-text">
           <h1>{props.title}</h1>
           <p>{props.text}</p>
-          <a href={props.url} className={props.btnclass}>
+          <a target="blank" href="https://www.trivago.in/" className={props.btnclass}>
             {props.buttonText}
           </a>
         </div>

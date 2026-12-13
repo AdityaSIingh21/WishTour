@@ -5,10 +5,12 @@ import car from "../Assets/2.jpg";
 import Destination from "../Destination";
 import Trip from "../Trip";
 import Foot from "../Footer";
+// import Login from "../Login";
 
 const Home = () => {
   return (
     <>
+    {/* <Login/> */}
       <Nav />
       <Hero
         cName="Hero"

@@ -1,6 +1,7 @@
 .from-container{
     margin:4rem 6rem;
     color:black;
+   
 }
 .from-container form{
     padding-top:3rem;
@@ -26,6 +27,7 @@
   }
   .from-container button{
     display: inline;
+    text-decoration: none;
   }
   @media screen  and (max-width:850px){
     .from-container{
